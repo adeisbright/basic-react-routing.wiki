@@ -19,7 +19,7 @@ Create a new branch and checkout into that branch to use this repository.
       $ git commit -m "Add all changes from basic-react-routing" 
       $ npm start
     `
-To get this repository  , do the following :
+If you do not have react-router-installed on your working directory  , do the following :
 >
     ` $ git clone https://github.com/adeisbright/basic-react-routing.git 
       $ cd basic-react-routing 
