@@ -8,6 +8,8 @@ The live version of the application runs on Google Cloud at **[Bigjara]**(https:
 1. React Router Basic Parts 
 
 ### Installation 
+Before installing the codes in this repository , please endeavor to checkout to a new branch using :
+` git checkout -b branchName`
 To get this repository  , do the following :
 >
     ` $ git clone https://github.com/adeisbright/basic-react-routing.git 
