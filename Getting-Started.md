@@ -11,7 +11,14 @@ The live version of the application runs on Google Cloud at **[Bigjara]**(https:
 You can bypass installing react-router-dom and react if you already have them installed on your system.
 Create a new branch and checkout into that branch to use this repository.
 > 
-    ` git checkout -b branchName`
+    ` git checkout -b branchName
+      git remote add basic-react-routing https://github.com/adeisbright/basic-react-routing.git 
+      git pull basic-react-routing --allow-unrelated-histories 
+      // You can then manually resolve any conflict
+      $ git add --all 
+      $ git commit -m "Add all changes from basic-react-routing" 
+      $ npm start
+    `
 To get this repository  , do the following :
 >
     ` $ git clone https://github.com/adeisbright/basic-react-routing.git 
